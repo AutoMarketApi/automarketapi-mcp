@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AutoMarketApi/automarketapi-mcp",
+  "title": "AutoMarketAPI MCP Server",
+  "description": "Official AutoMarketAPI MCP Server — Search 8M+ live verified used & new cars across 21 countries (EU, UK, US, Canada, Japan) from Claude, Cursor, ChatGPT & n8n.",
+  "version": "2.0.0",
+  "websiteUrl": "https://automarketapi.com/docs",
+  "repository": {
+    "url": "https://github.com/AutoMarketApi/automarketapi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.automarketapi.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Your AutoMarketAPI key (ama_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "automarketapi-mcp",
+      "version": "2.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "AUTOMARKET_API_KEY",
+          "description": "Your AutoMarketAPI key (ama_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
