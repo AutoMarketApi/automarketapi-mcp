@@ -1,24 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "com.automarketapi/mcp",
-  "description": "Search 8M+ live verified vehicles across 21 countries and 28 automotive portals by make, model, year, price, mileage, fuel, battery kWh, CO2, and city.",
-  "version": "2.0.0",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AutoMarketApi/automarketapi-mcp",
+  "title": "AutoMarketAPI",
+  "description": "Search 9M+ live cars across 21 countries & 30 portals (EU, UK, US, CA, JP). 100 free calls.",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/AutoMarketApi/automarketapi-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://automarketapi.com",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.automarketapi.com/mcp",
-      "headers": [
-        {
-          "name": "X-API-Key",
-          "description": "Your AutoMarketAPI key (get a free 7-day trial at https://automarketapi.com)",
-          "isRequired": false,
-          "isSecret": true
-        }
-      ]
+      "url": "https://api.automarketapi.com/mcp"
     }
   ]
 }
